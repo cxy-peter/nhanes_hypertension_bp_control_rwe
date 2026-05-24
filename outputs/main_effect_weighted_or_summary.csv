@@ -1,0 +1,2 @@
+outcome,method,term,odds_ratio,ci_low,ci_high,interpretation
+BP control <130/80,survey-weighted IPTW logistic regression,anti_htn_med,1.25,0.63,2.49,No statistically significant positive association in this cross-sectional observational analysis.

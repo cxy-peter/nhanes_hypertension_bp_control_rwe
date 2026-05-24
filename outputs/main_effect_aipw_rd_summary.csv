@@ -1,0 +1,2 @@
+estimand,estimate_risk_difference_pp,ci_low_pp,ci_high_pp,n
+AIPW risk difference: antihypertensive medication use vs none for BP control <130/80,-2.7,-13.4,8.0,1614

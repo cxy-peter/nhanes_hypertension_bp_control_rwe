@@ -1,0 +1,7 @@
+metric,value
+analytic_cohort_n,1927.0
+complete_case_model_n,1614.0
+treated_medication_users_n,1474.0
+untreated_non_users_n,140.0
+treated_rate,0.913
+excluded_missing_covariates_n,313.0
