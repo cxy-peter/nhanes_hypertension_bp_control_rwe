@@ -45,3 +45,12 @@ Rscript code/nhanes_hypertension_pipeline.R
 ## Interpretation
 
 NHANES is cross-sectional and treatment is not randomized. Use observational-association wording. This project demonstrates RWE workflow, complex survey analysis, TFL-style outputs, and sensitivity analysis; it does not prove medication efficacy.
+
+## Documentation versions
+
+The `docs/` folder contains four audience-specific report versions:
+
+- `docs/academic_report_en.md` - academic English report.
+- `docs/academic_report_zh.md` - academic Chinese report.
+- `docs/presentation_brief_en.md` - English briefing version for medical/business stakeholders.
+- `docs/presentation_brief_zh.md` - 中文汇报版，适合给医学团队、老板或在职人士快速过项目。
